@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>BaatCheet</title>
+    <link rel="stylesheet" href="HomeCSS.css"> 
+</head>
+<body>
+
+    <h1>BaatCheet</h1>
+
+    <div class="auth-container">
+        <form action="Register" method="post" class="auth-form">
+            
+            <div class="input-group">
+                <label>Name</label>
+                <input type="text" name="username" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" required>
+            </div>
+
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input 
+                    type="tel" 
+                    name="mobile" 
+                    pattern="[0-9]{10}" 
+                    required 
+                    placeholder="10-digit number">
+            </div>
+
+            <button type="submit" class="register-btn">
+                <span>Register</span>
+            </button>
+        </form>
+    </div>
+
+</body>
+</html>
